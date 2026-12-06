@@ -1,0 +1,44 @@
+# Python bytecode and tool caches
+__pycache__/
+*.py[cod]
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# Local environments and secrets
+.venv/
+.env
+.env.*
+!.env.example
+
+# Build and packaging artifacts
+build/
+dist/
+*.egg-info/
+
+# Jupyter transient files
+.ipynb_checkpoints/
+
+# Local data, model, and experiment artifacts
+/data/raw/
+/artifacts/
+/models/
+/mlruns/
+
+# Private local references, study records, and handovers
+/docs/reference/
+/docs/private/
+/docs/learning/private/
+/docs/handovers/
+/docs/progress/knowledge-gaps.md
+/docs/security/REFERENCE_PUBLICATION_REVIEW.md
+
+# IDE and operating-system files
+.DS_Store
+.idea/
+.vscode/
+
+# Test and coverage outputs
+.coverage
+coverage.xml
+htmlcov/
